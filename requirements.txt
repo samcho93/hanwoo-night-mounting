@@ -1,0 +1,6 @@
+ultralytics        # YOLOv8 mounting detector (detect/)
+opencv-python
+pandas
+pillow
+PySide6            # review/, viewer/
+pyinstaller        # viewer/build_exe.bat only

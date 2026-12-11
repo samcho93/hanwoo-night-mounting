@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.exe
+*.pt
+*.jpg
+*.mp4
+*.csv
+*.csv.gz
+*.jsonl
