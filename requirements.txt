@@ -3,4 +3,7 @@ opencv-python
 pandas
 pillow
 PySide6            # review/, viewer/
+numpy              # viewer/ (detect button)
+onnxruntime        # viewer/ (detect button)
+onnx               # viewer/export_onnx.py
 pyinstaller        # viewer/build_exe.bat only

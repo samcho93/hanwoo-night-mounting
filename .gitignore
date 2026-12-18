@@ -10,3 +10,4 @@ dist/
 *.csv
 *.csv.gz
 *.jsonl
+*.onnx
